@@ -21,7 +21,7 @@ deployed to the edge on Cloudflare.
   professionally.
 - **<a href="https://theshedwoodworks.andr3wb513.workers.dev">The Shed Woodworks</a>** — A site for Brian Swift, a woodworking artist in Spartanburg,
   SC, showcasing his one-of-a-kind tables, chairs, cutting boards, and wall art.
-- **This Site** — My personal home base: projects, blog, and contact, built on the
+- **This Site** — My personal home base: projects and contact, built on the
   same stack.
 
 ## Contact
